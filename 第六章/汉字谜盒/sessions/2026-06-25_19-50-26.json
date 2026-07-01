@@ -1,0 +1,69 @@
+{
+  "current_session": "2026-06-25_19-50-26",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！来猜个字谜吧：“一人藏在门里头”（打一字）"
+    },
+    {
+      "role": "user",
+      "content": "内"
+    },
+    {
+      "role": "assistant",
+      "content": "不对哦，门里藏人不是“内”字，再想想看～"
+    },
+    {
+      "role": "user",
+      "content": "闪"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！就是“闪”字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "“一加一不是二”（打一字）"
+    },
+    {
+      "role": "user",
+      "content": "王"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！就是“王”字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "“二人不是天”（打一字）"
+    },
+    {
+      "role": "user",
+      "content": "从"
+    },
+    {
+      "role": "assistant",
+      "content": "不对哦，注意不是两个人并排，是上下结构～"
+    },
+    {
+      "role": "user",
+      "content": "不知道"
+    },
+    {
+      "role": "assistant",
+      "content": "谜底是“夫”字！“二”和“人”上下组合就是“夫”，不是“天”。要不要再来一题？"
+    }
+  ]
+}

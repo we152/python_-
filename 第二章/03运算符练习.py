@@ -1,0 +1,16 @@
+# a = int(input("请输入一个数:"))
+# b = int(input("请输入一个数:"))
+# c = int(input("请输入一个数:"))
+# print("平均数=",(a+b+c)/3)
+# input("梯形面积计算")
+# a = int(input("上底:"))
+# b = int(input("下底:"))
+# c = int(input("高:"))
+# print("面积=",((a+b)*c)/2)
+# input("BMI的计算")
+# a = float(input("体重(kg):"))
+# b = float(input("身高(m):"))
+# print("BMI=",a/b**2)
+num = 4
+num **= 4
+print(num)

@@ -1,0 +1,53 @@
+{
+  "current_session": "2026-06-25_19-49-12",
+  "messages": [
+    {
+      "role": "user",
+      "content": "你好"
+    },
+    {
+      "role": "assistant",
+      "content": "你好！来猜个字谜吧：“一加一不是二”（打一字），请猜一个字~"
+    },
+    {
+      "role": "user",
+      "content": "王"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！就是“王”字！要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "“十口不是田”（打一字），猜猜看～"
+    },
+    {
+      "role": "user",
+      "content": "古"
+    },
+    {
+      "role": "assistant",
+      "content": "答对啦！正是“古”字～要不要再来一题？"
+    },
+    {
+      "role": "user",
+      "content": "来"
+    },
+    {
+      "role": "assistant",
+      "content": "“一人在内”（打一字），猜猜看～"
+    },
+    {
+      "role": "user",
+      "content": "肉"
+    },
+    {
+      "role": "assistant",
+      "content": "太棒了！就是“肉”字！要不要再来一题？"
+    }
+  ]
+}
